@@ -1,25 +1,42 @@
-//Display Digits of a Number in Reverse Orderimport java.util.Scanner;
+//Accept number from user and count the digits 
+
+import java.util.Scanner;
 class Digit
 {
-    public void DisplayDigits()
+    public int CountDigits(int iNo)
     {
-        int iNo = 9752;
-
         int iDigit = 0;
+
+        int iCount =0;
+
+        if(iNo < 0)
+        {
+            iNo = -iNo;
+        }
 
         while(iNo != 0)
         {
+        
             iDigit =iNo % 10;             
             iNo = iNo / 10;                              
-            System.out.println(iDigit);    
+            iCount++;    
         }
+        return iCount;
     }
 }
-class Program29
+class Program126
 {
     public static void main(String A[])
     {
+        Scanner scanner = new Scanner(System.in);
+        int iRet = 0;
         Digit digit = new Digit();
-        digit.DisplayDigits();
+
+        System.out.println("Enter number :");
+        int iValue =scanner.nextInt();
+
+        iRet = digit.CountDigits(iValue);
+
+        System.out.println("Number of Digits :"+iRet);
     }
 }
