@@ -24,7 +24,7 @@ class Digit
         return iCount;
     }
 }
-class Program126
+class Program30
 {
     public static void main(String A[])
     {
